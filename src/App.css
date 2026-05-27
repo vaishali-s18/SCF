@@ -1,0 +1,30 @@
+
+.page-wrapper {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+}
+
+
+.section-separator {
+  position: relative;
+  height: 1px;
+  margin: 0 auto;
+  max-width: 1200px;
+}
+
+.section-separator::after {
+  content: '';
+  position: absolute;
+  left: 10%;
+  right: 10%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(125, 163, 78, 0.15) 20%,
+    rgba(125, 163, 78, 0.25) 50%,
+    rgba(125, 163, 78, 0.15) 80%,
+    transparent 100%
+  );
+}
